@@ -1,5 +1,3 @@
-Welcome to the SurdiApp wiki!
-
 # Current roadblocks
 * Firebase Auth issue with persistence
 * Postgres database to be updated with user logging in
